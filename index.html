@@ -211,7 +211,7 @@ header .tel{margin-left:auto;font-weight:500;text-decoration:none;white-space:no
         <div class="eyebrow">Контакты</div>
         <h2 class="rf">Чтобы забрать подарок, напишите нам</h2>
       </div>
-      <p class="lead">Расскажите, что&nbsp;и&nbsp;откуда везёте. Посчитаем поставку, а&nbsp;декларацию оформим в&nbsp;подарок к&nbsp;договору.</p>
+      <p class="lead">Расскажите, что&nbsp;и&nbsp;откуда везёте. Посчитаем поставку с&nbsp;учётом подарка.</p>
     </div>
     <div class="people">
       <div class="person">
@@ -245,7 +245,7 @@ footer img{width:150px;height:auto;display:block}
 {
   const $=id=>document.getElementById(id);
   const arrow='<svg width="9" height="14" viewBox="0 0 9 14" aria-hidden="true"><path d="M1.5 1.5L7 7l-5.5 5.5" fill="none" stroke="#669BBC" stroke-width="2"/></svg>';
-  const words=['С Новым 2027 годом','Декларация в подарок до 31 января','Импорт из Китая','Экспорт','Таможенное оформление','Спасибо, что вы с нами'];
+  const words=['С Новым 2027 годом','Подарок ждёт до 31 января','Импорт из Китая','Экспорт','Таможенное оформление','Спасибо, что вы с нами'];
   const row=words.map(w=>'<span>'+w.toUpperCase()+'</span>'+arrow).join('');
   $('tick').innerHTML=row+row+row;
 
